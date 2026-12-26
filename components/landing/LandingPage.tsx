@@ -963,7 +963,6 @@ function TestimonialCarousel() {
 interface BACard { src: string; alt: string; width: number; height: number; }
 
 const BA_CARDS: BACard[] = [
-  { src: '/transformation-images/amardeep.png', alt: 'Amardeep transformation: 104 kg to 78 kg', width: 1080, height: 1080 },
   { src: '/transformation-images/nitesh-k.png', alt: 'Nitesh K transformation: 68 kg to 59 kg, HbA1c 5.6', width: 1080, height: 1080 },
   { src: '/transformation-images/karthik-s.jpeg', alt: 'Karthik S transformation', width: 1080, height: 1080 },
   { src: '/transformation-images/gaurav-j.jpg', alt: 'Gaurav J transformation: 86 kg to 68 kg', width: 1024, height: 1280 },
@@ -1643,7 +1642,7 @@ const FAQ_ITEMS = [
   {
     question: 'I have an injury. Can I still do this?',
     answer:
-      'Yes. We work with clients who have spinal surgery histories, knee replacements, shoulder issues, and lower back pain. Amardeep, our hero case study, came to us after L5 L6 decompression surgery. The training plan is designed around what your body can safely handle.',
+      'Yes. We work with clients who have spinal surgery histories, knee replacements, shoulder issues, and lower back pain. The training plan is designed around what your body can safely handle.',
   },
   {
     question: 'What’s the actual investment for the program?',

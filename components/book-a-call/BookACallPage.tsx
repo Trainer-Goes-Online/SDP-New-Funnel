@@ -417,7 +417,6 @@ function WhyCard() {
 interface BACard { src: string; alt: string; }
 
 const BA_CARDS: BACard[] = [
-  { src: '/transformation-images/amardeep.png', alt: 'Amardeep transformation: 104 kg to 78 kg' },
   { src: '/transformation-images/nitesh-k.png', alt: 'Nitesh K transformation: 68 kg to 59 kg, HbA1c 5.6' },
   { src: '/transformation-images/karthik-s.jpeg', alt: 'Karthik S transformation' },
   { src: '/transformation-images/gaurav-j.jpg', alt: 'Gaurav J transformation: 86 kg to 68 kg' },
